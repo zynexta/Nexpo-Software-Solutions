@@ -15,14 +15,14 @@ export function NexproLogo({ variant = "light", className }: NexproLogoProps) {
   return (
     <span
       dir="ltr"
-      className={cn("inline-flex items-center gap-3 select-none", className)}
+      className={cn("inline-flex items-center gap-2.5 sm:gap-3 select-none", className)}
     >
       {/* Circular N Emblem */}
       <svg
         xmlns="http://www.w3.org/2000/svg"
         viewBox="0 0 120 120"
         fill="none"
-        className="h-10 w-10 shrink-0 sm:h-11 sm:w-11"
+        className="h-8 w-8 shrink-0 sm:h-11 sm:w-11"
         aria-hidden="true"
       >
         {/* Left Navy Arc */}
@@ -46,7 +46,7 @@ export function NexproLogo({ variant = "light", className }: NexproLogoProps) {
 
       {/* Wordmark & Subtitle */}
       <span className="flex flex-col leading-none">
-        <span className="font-heading text-[21px] font-extrabold tracking-[0.04em] sm:text-[23px]">
+        <span className="font-heading text-[17px] font-extrabold tracking-[0.04em] sm:text-[23px]">
           <span className={isDarkBg ? "text-slate-200" : "text-[#5D6168]"}>
             NEX
           </span>
@@ -54,7 +54,7 @@ export function NexproLogo({ variant = "light", className }: NexproLogoProps) {
         </span>
         <span
           className={cn(
-            "mt-1 text-[8.5px] font-bold tracking-[0.16em] uppercase sm:text-[9px]",
+            "mt-0.5 text-[7.5px] font-bold tracking-[0.11em] uppercase sm:mt-1 sm:text-[9px] sm:tracking-[0.16em]",
             isDarkBg ? "text-slate-300" : "text-[#112E4B]"
           )}
         >

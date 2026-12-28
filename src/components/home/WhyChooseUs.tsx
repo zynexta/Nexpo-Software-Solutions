@@ -45,7 +45,7 @@ export function WhyChooseUs({ locale }: WhyChooseUsProps) {
               const Icon = ICONS[index % ICONS.length];
               return (
                 <AnimatedSection key={item.number} delay={index * 0.06}>
-                  <div className="group flex flex-col gap-4 py-7 sm:flex-row sm:items-start sm:gap-7 sm:py-8">
+                  <div className="group flex flex-col gap-3 py-5 sm:flex-row sm:items-start sm:gap-7 sm:py-8">
                     <div className="flex items-center gap-4 shrink-0">
                       <span
                         dir="ltr"

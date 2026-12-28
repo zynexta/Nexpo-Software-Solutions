@@ -44,7 +44,7 @@ export const SERVICES: ServiceItem[] = [
       },
     ],
     thumbnailImage: "/images/services/pos-billing.webp",
-    heroBannerImage: "/images/hero/pos-hero-classic.webp",
+    heroBannerImage: "/images/hero/pos-cafe.webp",
     galleryImages: [],
     icon: "MonitorSmartphone",
     highlights: [

@@ -44,7 +44,7 @@ export function Footer({ locale }: FooterProps) {
           </div>
 
           {/* Column 02: Quick Links (Card on mobile, open column on desktop) */}
-          <div className="col-span-1 rounded-xl border border-white/10 bg-white/[0.03] p-4 lg:col-span-2 lg:rounded-none lg:border-0 lg:bg-transparent lg:p-0">
+          <div className="col-span-1 rounded-xl border border-white/10 bg-white/[0.03] p-3.5 sm:p-4 lg:col-span-2 lg:rounded-none lg:border-0 lg:bg-transparent lg:p-0">
             <h3 className="text-[11px] font-bold tracking-[0.14em] text-white uppercase sm:text-xs">
               {t.footer.quickLinks}
             </h3>
@@ -63,7 +63,7 @@ export function Footer({ locale }: FooterProps) {
           </div>
 
           {/* Column 03: Services (Card on mobile, open column on desktop) */}
-          <div className="col-span-1 rounded-xl border border-white/10 bg-white/[0.03] p-4 lg:col-span-3 lg:rounded-none lg:border-0 lg:bg-transparent lg:p-0">
+          <div className="col-span-1 rounded-xl border border-white/10 bg-white/[0.03] p-3.5 sm:p-4 lg:col-span-3 lg:rounded-none lg:border-0 lg:bg-transparent lg:p-0">
             <h3 className="text-[11px] font-bold tracking-[0.14em] text-white uppercase sm:text-xs">
               {t.footer.services}
             </h3>

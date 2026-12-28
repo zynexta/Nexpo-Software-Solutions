@@ -29,7 +29,7 @@ export async function generateMetadata({
       locale === "ar"
         ? "شركة حلول تقنية في مكة المكرمة تقدم أنظمة نقاط البيع والفوترة، كاميرات المراقبة الأمنية، وحلول الشبكات للشركات."
         : "Makkah-based IT & Software Solutions provider offering POS billing software, CCTV installation & support, and office LAN networking solutions.",
-    image: "/images/hero/pos-hero-classic.webp",
+    image: "/images/hero/pos-cafe.webp",
   });
 }
 

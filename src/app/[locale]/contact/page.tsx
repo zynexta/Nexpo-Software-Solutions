@@ -79,7 +79,7 @@ export default async function ContactPage({ params }: ContactPageProps) {
       {/* 1. Direct Contact Channels Strip (3-column layout) */}
       <section className="border-b border-[#E5E7EB] bg-white py-10 sm:py-12">
         <Container>
-          <div className="grid grid-cols-1 gap-4 sm:grid-cols-3">
+          <div className="grid grid-cols-1 gap-4 md:grid-cols-3">
             <a
               href={COMPANY_INFO.phoneHref}
               className="group flex items-center gap-4 rounded-xl border border-[#E5E7EB] bg-[#F5F7FA] p-5 transition-colors hover:border-[#112E4B] hover:bg-white"
@@ -234,7 +234,7 @@ export default async function ContactPage({ params }: ContactPageProps) {
                     </dd>
                   </div>
 
-                  <div className="col-span-2 flex items-center justify-between border-t border-[#E5E7EB] pt-3">
+                  <div className="col-span-2 flex flex-wrap items-center justify-between gap-3 border-t border-[#E5E7EB] pt-3">
                     <div>
                       <dt className="text-[11px] font-semibold tracking-wider text-[#64748B] uppercase">
                         {locale === "ar" ? "المدينة" : "City"}

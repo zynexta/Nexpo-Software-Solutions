@@ -36,7 +36,7 @@ export const HERO_SLIDES: HeroSlide[] = [
       label: { en: "Explore Services", ar: "استكشف الخدمات" },
       href: "/#services",
     },
-    image: "/images/hero/pos-hero-classic.webp",
+    image: "/images/hero/pos-cafe.webp",
     imageAlt: {
       en: "Modern black touchscreen POS billing terminal with thermal receipt printer on a contemporary commercial counter",
       ar: "جهاز نقاط بيع بشاشة لمس سوداء حديثة مع طابعة فواتير حرارية على طاولة متجر عصري",
@@ -77,7 +77,7 @@ export const HERO_SLIDES: HeroSlide[] = [
       label: { en: "Explore CCTV", ar: "استكشف المراقبة" },
       href: "/services/cctv-security-systems",
     },
-    image: "/images/hero/cctv-hero.webp",
+    image: "/images/hero/cctv-warehouse.webp",
     imageAlt: {
       en: "Professional commercial IP CCTV security camera installed inside a modern building",
       ar: "كاميرا مراقبة احترافية عالية الدقة مثبتة داخل مبنى تجاري حديث",
@@ -118,7 +118,7 @@ export const HERO_SLIDES: HeroSlide[] = [
       label: { en: "Explore Networking", ar: "استكشف حلول الشبكات" },
       href: "/services/networking-solutions",
     },
-    image: "/images/hero/network-hero.webp",
+    image: "/images/hero/network-server.webp",
     imageAlt: {
       en: "Modern enterprise server rack with neatly organised ethernet cables and network switches",
       ar: "خزانة خوادم حديثة مع كابلات شبكة منظمة ومبدلات شبكة احترافية",

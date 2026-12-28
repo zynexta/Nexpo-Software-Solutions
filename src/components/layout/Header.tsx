@@ -45,7 +45,7 @@ export function Header({ locale }: HeaderProps) {
             : "border-b border-[#E5E7EB]"
         }`}
       >
-        <Container className="flex h-full items-center justify-between gap-6">
+        <Container className="flex h-full items-center justify-between gap-2 sm:gap-4 lg:gap-6">
           {/* Left: Original NEXPRO Logo */}
           <Link
             href={localizePath(locale, "/")}
@@ -174,12 +174,12 @@ export function Header({ locale }: HeaderProps) {
           </nav>
 
           {/* Right: Language Switcher & Call Us CTA + Mobile Hamburger */}
-          <div className="flex items-center gap-2.5 sm:gap-3">
-            <LanguageSwitcher locale={locale} className="hidden sm:inline-flex" />
+          <div className="flex shrink-0 items-center gap-2 sm:gap-3">
+            <LanguageSwitcher locale={locale} className="hidden md:inline-flex" />
 
             <a
               href={COMPANY_INFO.phoneHref}
-              className="hidden items-center gap-2 rounded-lg bg-[#DB192E] px-4 py-2.5 text-sm font-semibold text-white shadow-xs transition-colors hover:bg-[#b81325] sm:inline-flex"
+              className="hidden items-center gap-2 rounded-lg bg-[#DB192E] px-4 py-2.5 text-sm font-semibold text-white shadow-xs transition-colors hover:bg-[#b81325] md:inline-flex"
             >
               <Phone className="h-4 w-4 shrink-0" aria-hidden="true" />
               <span>{t.header.callUs}</span>
@@ -189,7 +189,7 @@ export function Header({ locale }: HeaderProps) {
               type="button"
               onClick={() => setMobileOpen(true)}
               aria-label={t.header.openMenu}
-              className="inline-flex h-10 w-10 items-center justify-center rounded-lg border border-[#E5E7EB] text-[#112E4B] hover:bg-[#F5F7FA] lg:hidden"
+              className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-lg border border-[#E5E7EB] text-[#112E4B] hover:bg-[#F5F7FA] lg:hidden"
             >
               <Menu className="h-5 w-5" aria-hidden="true" />
             </button>

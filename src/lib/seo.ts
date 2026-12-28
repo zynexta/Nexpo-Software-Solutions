@@ -32,7 +32,7 @@ export function buildPageMetadata({
   path,
   title,
   description,
-  image = "/images/hero/pos-hero-classic.webp",
+  image = "/images/hero/pos-cafe.webp",
 }: {
   locale: Locale;
   path: string;
@@ -104,7 +104,7 @@ export function getLocalBusinessJsonLd(locale: Locale) {
         ? "شركة حلول تقنية المعلومات والبرمجيات في مكة المكرمة: أنظمة نقاط البيع، كاميرات المراقبة، وحلول الشبكات."
         : "IT & Software Solutions provider in Makkah, Saudi Arabia offering POS billing software, CCTV security systems, and networking solutions.",
     url: `${base}/${locale}`,
-    image: `${base}/images/hero/pos-hero-classic.webp`,
+    image: `${base}/images/hero/pos-cafe.webp`,
     telephone: "+966535800158",
     email: COMPANY_INFO.email,
     address: {

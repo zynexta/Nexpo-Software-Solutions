@@ -116,7 +116,11 @@ export function HeroSlider({ locale }: HeroSliderProps) {
               <div className="relative flex min-h-[88svh] w-full items-end overflow-hidden md:h-[clamp(560px,42.5vw,780px)] md:min-h-0 md:items-center">
                 {/* Full-width Background Photograph with Responsive Art Direction */}
                 <div className="absolute inset-0 overflow-hidden">
-                  <picture className="block h-full w-full">
+                  <picture
+                    className={`block h-full w-full ${
+                      locale === "ar" ? "-scale-x-100" : ""
+                    }`}
+                  >
                     <source
                       media="(max-width: 767px)"
                       srcSet={mobileImage}
@@ -135,7 +139,7 @@ export function HeroSlider({ locale }: HeroSliderProps) {
                         isActive && !prefersReducedMotion
                           ? "scale-[1.035]"
                           : "scale-100"
-                      } ${locale === "ar" ? "-scale-x-100" : ""}`}
+                      }`}
                     />
                   </picture>
                   {/* Desktop directional gradient */}

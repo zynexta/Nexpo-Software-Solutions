@@ -23,9 +23,9 @@ export const en = {
   },
   aboutSection: {
     label: "ABOUT NEXPRO",
-    heading: "Your Technology Partner in Makkah.",
+    heading: "Your Technology Partner in Saudi Arabia.",
     paragraphs: [
-      "NEXPRO IT & Software Solutions is a Makkah-based technology service provider offering POS billing software, CCTV security systems and networking solutions for businesses.",
+      "NEXPRO IT & Software Solutions is a Saudi Arabia-based technology service provider offering POS billing software, CCTV security systems, office networking, biometric access control, and IT support for businesses.",
       "Our focus is on understanding business requirements and helping customers choose suitable technology solutions for their operations.",
     ],
     cta: "Discover NEXPRO",
@@ -34,7 +34,7 @@ export const en = {
     label: "THE NEXPRO ADVANTAGE",
     heading: "Why Choose NEXPRO?",
     description:
-      "A practical, consultative approach to business technology in Makkah—combining software, security, and network infrastructure under one roof.",
+      "A practical, consultative approach to business technology in Saudi Arabia—combining software, security, and network infrastructure under one roof.",
     items: [
       {
         number: "01",
@@ -50,9 +50,9 @@ export const en = {
       },
       {
         number: "03",
-        title: "Local Presence in Makkah",
+        title: "Local Presence in Saudi Arabia",
         description:
-          "Based in Ar Rusayfah, Makkah, we provide direct local consultation, site-aware planning, and accessible support when you need it.",
+          "Operating across Saudi Arabia, we provide direct consultation, site-aware planning, and accessible support when you need it.",
       },
       {
         number: "04",
@@ -104,7 +104,7 @@ export const en = {
     label: "GET IN TOUCH",
     heading: "Let's Discuss Your Technology Needs.",
     description:
-      "Contact our team in Makkah to enquire about POS billing software, CCTV security systems, or networking solutions.",
+      "Contact our team to enquire about POS billing software, CCTV security, office networking, biometric access control, or IT support.",
     phoneLabel: "Phone",
     whatsappLabel: "WhatsApp",
     emailLabel: "Email",
@@ -157,7 +157,7 @@ export const en = {
     relatedHeading: "Related Services",
     ctaTitle: "Interested in this solution for your business?",
     ctaDescription:
-      "Speak directly with our Makkah team on WhatsApp to discuss your site requirements and request a quotation.",
+      "Speak directly with our team on WhatsApp to discuss your site requirements and request a quotation.",
     ctaWhatsapp: "Enquire on WhatsApp",
     ctaCall: "Call +966 535 800 158",
   },
@@ -165,11 +165,11 @@ export const en = {
     bannerLabel: "ABOUT US",
     bannerTitle: "NEXPRO IT & Software Solutions",
     bannerDescription:
-      "A Makkah-based technology partner helping businesses build dependable billing, security, and networking foundations.",
+      "A Saudi Arabia-based technology partner helping businesses build dependable billing, security, and networking foundations.",
     introLabel: "WHO WE ARE",
     introHeading: "Practical Technology Built Around Your Operations.",
     introParagraphs: [
-      "NEXPRO IT & Software Solutions is a technology service provider located in Ar Rusayfah, Makkah, Saudi Arabia. We support commercial businesses with three core pillars: POS billing software, CCTV & security systems, and structured networking solutions.",
+      "NEXPRO IT & Software Solutions is a technology service provider operating across Saudi Arabia. We support commercial businesses with four core pillars: POS billing software, CCTV installation & support, office LAN networking, and IT maintenance.",
       "Rather than pushing unnecessary complexity, we focus on understanding how your business operates day to day—whether you manage a busy retail counter, a restaurant or café, a corporate office, or a commercial building—and matching you with practical, reliable technology.",
     ],
     approachLabel: "OUR APPROACH",
@@ -188,7 +188,7 @@ export const en = {
       {
         title: "Local Accountability",
         description:
-          "Operating in Makkah allows us to communicate directly, visit when needed, and build long-term working relationships.",
+          "Our presence in Saudi Arabia allows us to communicate directly, visit when needed, and build long-term working relationships.",
       },
     ],
     valuesLabel: "OUR VALUES",
@@ -215,17 +215,17 @@ export const en = {
     bannerLabel: "OUR SERVICES",
     bannerTitle: "Technology Solutions for Modern Businesses",
     bannerDescription:
-      "Explore our confirmed core services in POS billing software, CCTV & security systems, and networking infrastructure in Makkah.",
+      "Explore our core services in POS billing software, CCTV installation & support, office networking, and IT maintenance across Saudi Arabia.",
   },
   contactPage: {
     bannerLabel: "CONTACT US",
     bannerTitle: "Start a Conversation with NEXPRO",
     bannerDescription:
-      "Reach out by phone, email, or WhatsApp to discuss your business technology requirements in Makkah.",
+      "Reach out by phone, email, or WhatsApp to discuss your business technology requirements across Saudi Arabia.",
     addressTitle: "Office & National Address",
     directChannelsTitle: "Direct Contact Channels",
     hoursLabel: "Location",
-    hoursValue: "Makkah, Saudi Arabia",
+    hoursValue: "Saudi Arabia",
   },
   footer: {
     quickLinks: "Quick Links",

@@ -28,12 +28,12 @@ export async function generateMetadata({
     path: "/services",
     title:
       locale === "ar"
-        ? "خدماتنا | أنظمة نقاط البيع، كاميرات المراقبة، وحلول الشبكات في مكة"
-        : "Services | POS Billing, CCTV Installation & Office Networking in Makkah",
+        ? "خدماتنا | أنظمة نقاط البيع، كاميرات المراقبة، الشبكات، والبصمة في السعودية"
+        : "Services | POS Billing, CCTV, Networking & Biometrics in Saudi Arabia",
     description:
       locale === "ar"
-        ? "استكشف خدمات نيكسبرو في مكة المكرمة: أنظمة نقاط البيع والفوترة، تركيب ودعم كاميرات المراقبة، وتجهيز شبكات المكاتب."
-        : "Explore NEXPRO IT services in Makkah, Saudi Arabia: POS billing software, CCTV installation & support, and complete office LAN networking.",
+        ? "استكشف خدمات نيكسبرو في المملكة العربية السعودية: أنظمة نقاط البيع والفوترة، كاميرات المراقبة، شبكات المكاتب، أنظمة البصمة، والدعم الفني."
+        : "Explore NEXPRO IT services in Saudi Arabia: POS billing software, CCTV installation & support, office LAN networking, biometric access, and IT support.",
     image: "/images/hero/network-hero.webp",
   });
 }
@@ -44,6 +44,7 @@ export default async function ServicesPage({ params }: ServicesPageProps) {
 
   const t = getDictionary(locale);
   const services = getSortedServices();
+  const [primaryService, ...secondaryServices] = services;
   const baseUrl = getBaseUrl();
 
   const breadcrumbJsonLd = getBreadcrumbJsonLd([
@@ -80,14 +81,34 @@ export default async function ServicesPage({ params }: ServicesPageProps) {
         ]}
       />
 
-      <section className="section-padding bg-[#F5F7FA]">
+      <section className="bg-[#F5F7FA] py-10 sm:py-12 lg:py-14">
         <Container>
-          <div className="grid grid-cols-1 gap-5 sm:grid-cols-2 lg:grid-cols-4">
-            {services.map((service, index) => (
-              <AnimatedSection key={service.id} delay={index * 0.06}>
-                <ServiceCard service={service} locale={locale} />
+          <div className="grid grid-cols-1 gap-3.5 sm:gap-4 lg:grid-cols-12 lg:items-stretch">
+            {primaryService && (
+              <AnimatedSection className="h-full lg:col-span-5">
+                <ServiceCard
+                  service={primaryService}
+                  locale={locale}
+                  variant="featured"
+                />
               </AnimatedSection>
-            ))}
+            )}
+
+            <div className="grid grid-cols-1 gap-3.5 sm:grid-cols-2 sm:gap-4 lg:col-span-7">
+              {secondaryServices.map((service, index) => (
+                <AnimatedSection
+                  key={service.id}
+                  delay={(index + 1) * 0.05}
+                  className="h-full"
+                >
+                  <ServiceCard
+                    service={service}
+                    locale={locale}
+                    variant="compact"
+                  />
+                </AnimatedSection>
+              ))}
+            </div>
           </div>
         </Container>
       </section>

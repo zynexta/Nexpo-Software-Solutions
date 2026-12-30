@@ -20,6 +20,11 @@ export const COMPANY_INFO = {
   email: "info@nexproksa.com",
   emailHref: "mailto:info@nexproksa.com",
   website: "www.nexproksa.com",
+  // Demo social links — replace with official URLs when ready
+  social: {
+    instagram: "https://instagram.com/nexproksa",
+    facebook: "https://facebook.com/nexproksa",
+  },
   siteUrl: process.env.NEXT_PUBLIC_SITE_URL || "https://www.nexproksa.com",
   nationalAddress: {
     shortAddress: "MCCA3086",

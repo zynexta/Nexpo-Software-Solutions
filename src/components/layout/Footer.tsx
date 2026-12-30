@@ -1,7 +1,13 @@
 "use client";
 
 import Link from "next/link";
-import { ArrowUp, Mail, MapPin, MessageCircle, Phone } from "lucide-react";
+import {
+  ArrowUp,
+  Mail,
+  MapPin,
+  MessageCircle,
+  Phone,
+} from "lucide-react";
 import { NexproLogo } from "@/components/shared/NexproLogo";
 import { Container } from "@/components/ui/Container";
 import { COMPANY_INFO } from "@/data/company";
@@ -38,9 +44,53 @@ export function Footer({ locale }: FooterProps) {
             </p>
             <p className="mt-2 max-w-sm text-xs leading-relaxed text-slate-400 sm:text-sm">
               {locale === "ar"
-                ? "شركة حلول تقنية المعلومات والبرمجيات في مكة المكرمة — أنظمة نقاط البيع، كاميرات المراقبة، وحلول الشبكات للأعمال."
-                : "Makkah-based IT & Software Solutions provider delivering POS billing software, CCTV security systems, and networking infrastructure for modern businesses."}
+                ? "شركة حلول تقنية المعلومات والبرمجيات في المملكة العربية السعودية — أنظمة نقاط البيع، كاميرات المراقبة، الشبكات، وأنظمة البصمة."
+                : "Saudi Arabia-based IT & Software Solutions provider delivering POS billing software, CCTV security, networking, and biometric access systems."}
             </p>
+            <div className="mt-4 flex items-center gap-2.5">
+              <a
+                href={COMPANY_INFO.social.instagram}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Instagram"
+                className="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-white/15 bg-white/5 text-slate-300 transition-colors hover:border-[#DB192E] hover:bg-[#DB192E] hover:text-white"
+              >
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  className="h-4 w-4"
+                  aria-hidden="true"
+                >
+                  <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+                  <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+                  <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+                </svg>
+              </a>
+              <a
+                href={COMPANY_INFO.social.facebook}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="Facebook"
+                className="inline-flex h-9 w-9 items-center justify-center rounded-lg border border-white/15 bg-white/5 text-slate-300 transition-colors hover:border-[#DB192E] hover:bg-[#DB192E] hover:text-white"
+              >
+                <svg
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  strokeWidth="2"
+                  strokeLinecap="round"
+                  strokeLinejoin="round"
+                  className="h-4 w-4"
+                  aria-hidden="true"
+                >
+                  <path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" />
+                </svg>
+              </a>
+            </div>
           </div>
 
           {/* Column 02: Quick Links (Card on mobile, open column on desktop) */}

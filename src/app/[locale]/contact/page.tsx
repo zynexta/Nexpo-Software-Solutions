@@ -28,12 +28,12 @@ export async function generateMetadata({
     path: "/contact",
     title:
       locale === "ar"
-        ? "تواصل معنا | نيكسبرو لحلول تقنية المعلومات والبرمجيات - مكة المكرمة"
-        : "Contact Us | NEXPRO IT & Software Solutions - Makkah",
+        ? "تواصل معنا | نيكسبرو لحلول تقنية المعلومات والبرمجيات - السعودية"
+        : "Contact Us | NEXPRO IT & Software Solutions - Saudi Arabia",
     description:
       locale === "ar"
-        ? "تواصل مع نيكسبرو في مكة المكرمة عبر الهاتف أو واتساب أو البريد الإلكتروني للاستفسار عن أنظمة نقاط البيع وكاميرات المراقبة والشبكات."
-        : "Contact NEXPRO IT & Software Solutions in Ar Rusayfah, Makkah by phone, WhatsApp, or email for POS, CCTV, and networking enquiries.",
+        ? "تواصل مع نيكسبرو في المملكة العربية السعودية عبر الهاتف أو واتساب أو البريد الإلكتروني للاستفسار عن حلولنا التقنية."
+        : "Contact NEXPRO IT & Software Solutions in Saudi Arabia by phone, WhatsApp, or email for POS, CCTV, networking, and biometric enquiries.",
     image: "/images/industries/commercial.webp",
   });
 }

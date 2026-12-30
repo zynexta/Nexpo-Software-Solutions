@@ -27,11 +27,11 @@ const ibmPlexSansArabic = IBM_Plex_Sans_Arabic({
 export const metadata: Metadata = {
   metadataBase: new URL(getBaseUrl()),
   title: {
-    default: "NEXPRO IT & Software Solutions | Your Complete IT Partner in Makkah",
+    default: "NEXPRO IT & Software Solutions | Your Complete IT Partner in Saudi Arabia",
     template: "%s",
   },
   description:
-    "POS billing software, CCTV & security systems, and networking solutions for businesses in Makkah, Saudi Arabia.",
+    "POS billing software, CCTV & security systems, office networking, biometric access, and IT support for businesses in Saudi Arabia.",
   icons: {
     icon: "/icon.svg",
   },

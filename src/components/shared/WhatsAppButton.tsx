@@ -13,7 +13,7 @@ export function FloatingWhatsApp({ locale }: FloatingWhatsAppProps) {
   const t = getDictionary(locale);
   const message =
     locale === "ar"
-      ? "مرحباً نيكسبرو، أود الاستفسار عن خدماتكم في مكة المكرمة."
+      ? "مرحباً نيكسبرو، أود الاستفسار عن خدماتكم."
       : "Hello NEXPRO, I would like to enquire about your IT and software solutions.";
 
   return (

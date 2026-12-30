@@ -101,8 +101,8 @@ export function getLocalBusinessJsonLd(locale: Locale) {
     name: COMPANY_INFO.fullName[locale],
     description:
       locale === "ar"
-        ? "شركة حلول تقنية المعلومات والبرمجيات في مكة المكرمة: أنظمة نقاط البيع، كاميرات المراقبة، وحلول الشبكات."
-        : "IT & Software Solutions provider in Makkah, Saudi Arabia offering POS billing software, CCTV security systems, and networking solutions.",
+        ? "شركة حلول تقنية المعلومات والبرمجيات في المملكة العربية السعودية: أنظمة نقاط البيع، كاميرات المراقبة، وحلول الشبكات."
+        : "IT & Software Solutions provider in Saudi Arabia offering POS billing software, CCTV security systems, office networking, and IT support.",
     url: `${base}/${locale}`,
     image: `${base}/images/hero/pos-cafe.webp`,
     telephone: "+966535800158",

@@ -23,12 +23,12 @@ export async function generateMetadata({
     path: "",
     title:
       locale === "ar"
-        ? "نيكسبرو لحلول تقنية المعلومات والبرمجيات | شريكك التقني المتكامل في مكة"
-        : "NEXPRO IT & Software Solutions | Your Complete IT Partner in Makkah",
+        ? "نيكسبرو لحلول تقنية المعلومات والبرمجيات | شريكك التقني المتكامل في السعودية"
+        : "NEXPRO IT & Software Solutions | Your Complete IT Partner in Saudi Arabia",
     description:
       locale === "ar"
-        ? "شركة حلول تقنية في مكة المكرمة تقدم أنظمة نقاط البيع والفوترة، كاميرات المراقبة الأمنية، وحلول الشبكات للشركات."
-        : "Makkah-based IT & Software Solutions provider offering POS billing software, CCTV installation & support, and office LAN networking solutions.",
+        ? "شركة حلول تقنية في المملكة العربية السعودية تقدم أنظمة نقاط البيع، كاميرات المراقبة، شبكات المكاتب، أنظمة البصمة، والدعم الفني."
+        : "Saudi Arabia-based IT & Software Solutions provider offering POS billing software, CCTV installation & support, office LAN networking, and biometric access control.",
     image: "/images/hero/pos-cafe.webp",
   });
 }

@@ -9,8 +9,8 @@ export const HERO_SLIDES: HeroSlide[] = [
       ar: "أنظمة نقاط البيع والفوترة",
     },
     label: {
-      en: "MAKKAH, SAUDI ARABIA",
-      ar: "مكة المكرمة، المملكة العربية السعودية",
+      en: "SAUDI ARABIA",
+      ar: "المملكة العربية السعودية",
     },
     headlinePrefix: {
       en: "Your Complete",
@@ -21,15 +21,15 @@ export const HERO_SLIDES: HeroSlide[] = [
       ar: "المتكامل.",
     },
     description: {
-      en: "POS billing, CCTV security, and office networking for businesses in Makkah.",
-      ar: "أنظمة نقاط البيع، كاميرات المراقبة، وشبكات المكاتب للأعمال في مكة المكرمة.",
+      en: "POS billing, CCTV security, networking, biometric access, and IT support in Saudi Arabia.",
+      ar: "أنظمة نقاط البيع، كاميرات المراقبة، الشبكات، أنظمة البصمة، والدعم الفني في المملكة العربية السعودية.",
     },
     primaryCta: {
       label: { en: "WhatsApp Us", ar: "تواصل عبر واتساب" },
       type: "whatsapp",
       whatsappMessage: {
-        en: "Hello NEXPRO, I would like to enquire about your IT and software solutions in Makkah.",
-        ar: "مرحباً نيكسبرو، أود الاستفسار عن حلول تقنية المعلومات والبرمجيات الخاصة بكم في مكة المكرمة.",
+        en: "Hello NEXPRO, I would like to enquire about your IT and software solutions in Saudi Arabia.",
+        ar: "مرحباً نيكسبرو، أود الاستفسار عن حلول تقنية المعلومات والبرمجيات الخاصة بكم في المملكة العربية السعودية.",
       },
     },
     secondaryCta: {

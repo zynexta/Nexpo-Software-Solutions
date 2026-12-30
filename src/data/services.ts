@@ -26,8 +26,8 @@ export const SERVICES: ServiceItem[] = [
       ar: "حلول متكاملة لفوترة التجزئة والجملة مع سرعة في البيع، إدارة المخزون، تقارير المبيعات، ودعم تعدد المستخدمين.",
     },
     detailedDescription: {
-      en: "Streamline your business operations with our advanced POS Billing Software for retail stores, supermarkets, wholesale outlets, restaurants, and cafés in Makkah. Paired with compatible touchscreen terminals, thermal receipt printers, cash drawers, and barcode scanners.",
-      ar: "نظّم عمليات منشأتك التجارية مع برمجيات نقاط البيع المتطورة لمتاجر التجزئة والسوبرماركت والجملة والمطاعم والمقاهي في مكة المكرمة، مع توافق كامل مع شاشات اللمس وطابعات الفواتير وأدراج النقد وقارئات الباركود.",
+      en: "Streamline your business operations with our advanced POS Billing Software for retail stores, supermarkets, wholesale outlets, restaurants, and cafés in Saudi Arabia. Paired with compatible touchscreen terminals, thermal receipt printers, cash drawers, and barcode scanners.",
+      ar: "نظّم عمليات منشأتك التجارية مع برمجيات نقاط البيع المتطورة لمتاجر التجزئة والسوبرماركت والجملة والمطاعم والمقاهي في المملكة العربية السعودية، مع توافق كامل مع شاشات اللمس وطابعات الفواتير وأدراج النقد وقارئات الباركود.",
     },
     overviewPoints: [
       {
@@ -140,21 +140,21 @@ export const SERVICES: ServiceItem[] = [
       ar: "مرحباً نيكسبرو، أود الاستفسار عن أنظمة نقاط البيع والفوترة والأجهزة الخاصة بها.",
     },
     seoTitle: {
-      en: "POS Billing Software in Makkah | NEXPRO IT & Software Solutions",
-      ar: "أنظمة نقاط البيع والفوترة في مكة المكرمة | نيكسبرو لحلول تقنية المعلومات",
+      en: "POS Billing Software in Saudi Arabia | NEXPRO IT & Software Solutions",
+      ar: "أنظمة نقاط البيع والفوترة في المملكة العربية السعودية | نيكسبرو لحلول تقنية المعلومات",
     },
     seoDescription: {
-      en: "Complete retail & wholesale POS billing software with touchscreen terminals, thermal receipt printers, cash drawers, and barcode scanners in Makkah.",
-      ar: "حلول متكاملة لأنظمة نقاط البيع والفوترة للتجزئة والجملة مع الشاشات والطابعات وأدراج النقد وقارئات الباركود في مكة المكرمة.",
+      en: "Complete retail & wholesale POS billing software with touchscreen terminals, thermal receipt printers, cash drawers, and barcode scanners in Saudi Arabia.",
+      ar: "حلول متكاملة لأنظمة نقاط البيع والفوترة للتجزئة والجملة مع الشاشات والطابعات وأدراج النقد وقارئات الباركود في المملكة العربية السعودية.",
     },
     featured: true,
-    displayOrder: 1,
+    displayOrder: 2,
   },
   {
     id: "cctv-security-systems",
     slug: "cctv-security-systems",
     title: {
-      en: "CCTV Installation & Support",
+      en: "CCTV & Security Systems",
       ar: "تركيب ودعم كاميرات المراقبة CCTV",
     },
     shortDescription: {
@@ -162,8 +162,8 @@ export const SERVICES: ServiceItem[] = [
       ar: "احمِ منشأتك مع خدمات تركيب كاميرات المراقبة الاحترافية، المشاهدة عن بُعد، الصيانة، وحلول الترقية.",
     },
     detailedDescription: {
-      en: "NEXPRO provides professional CCTV installation and support for commercial premises, offices, warehouses, and retail stores in Makkah. From indoor and outdoor cameras with NVR/DVR recording to mobile live-view remote monitoring and ongoing maintenance or upgrades, we keep your business protected.",
-      ar: "تقدم نيكسبرو خدمات تركيب ودعم كاميرات المراقبة الاحترافية للمحلات التجارية والمكاتب والمستودعات في مكة المكرمة. بدءاً من الكاميرات الداخلية والخارجية وأجهزة التسجيل وحتى تفعيل البث المباشر على الجوال والصيانة والترقية.",
+      en: "NEXPRO provides professional CCTV installation and support for commercial premises, offices, warehouses, and retail stores in Saudi Arabia. From indoor and outdoor cameras with NVR/DVR recording to mobile live-view remote monitoring and ongoing maintenance or upgrades, we keep your business protected.",
+      ar: "تقدم نيكسبرو خدمات تركيب ودعم كاميرات المراقبة الاحترافية للمحلات التجارية والمكاتب والمستودعات في المملكة العربية السعودية. بدءاً من الكاميرات الداخلية والخارجية وأجهزة التسجيل وحتى تفعيل البث المباشر على الجوال والصيانة والترقية.",
     },
     overviewPoints: [
       {
@@ -244,21 +244,21 @@ export const SERVICES: ServiceItem[] = [
       ar: "مرحباً نيكسبرو، أود الاستفسار عن خدمات تركيب ودعم كاميرات المراقبة CCTV.",
     },
     seoTitle: {
-      en: "CCTV Installation & Support in Makkah | NEXPRO IT & Software Solutions",
-      ar: "تركيب ودعم كاميرات المراقبة في مكة المكرمة | نيكسبرو",
+      en: "CCTV Installation & Support in Saudi Arabia | NEXPRO IT & Software Solutions",
+      ar: "تركيب ودعم كاميرات المراقبة في المملكة العربية السعودية | نيكسبرو",
     },
     seoDescription: {
-      en: "Professional CCTV installation, live remote monitoring, maintenance, support, and upgrade solutions for businesses in Makkah, Saudi Arabia.",
-      ar: "تركيب كاميرات المراقبة، المشاهدة عن بُعد، الصيانة، والدعم الفني وترقية الأنظمة في مكة المكرمة.",
+      en: "Professional CCTV installation, live remote monitoring, maintenance, support, and upgrade solutions for businesses in Saudi Arabia.",
+      ar: "تركيب كاميرات المراقبة، المشاهدة عن بُعد، الصيانة، والدعم الفني وترقية الأنظمة في المملكة العربية السعودية.",
     },
     featured: true,
-    displayOrder: 2,
+    displayOrder: 3,
   },
   {
     id: "networking-solutions",
     slug: "networking-solutions",
     title: {
-      en: "Complete Office LAN & Networking",
+      en: "Office Networking & IT Infrastructure",
       ar: "تجهيز شبكات المكاتب LAN والاتصال",
     },
     shortDescription: {
@@ -266,8 +266,8 @@ export const SERVICES: ServiceItem[] = [
       ar: "تركيب وإعداد احترافي لشبكات المكاتب الموثوقة والآمنة وعالية الأداء مع المبدلات والموجهات والواي فاي.",
     },
     detailedDescription: {
-      en: "NEXPRO delivers complete office LAN and security networking setup for offices, branches, and commercial premises in Makkah. From switch installation, router configuration, and structured network cabling to enterprise Wi-Fi, CCTV integration, and ongoing support, we keep your business connected.",
-      ar: "تقدم نيكسبرو حلول تجهيز شبكات المكاتب LAN والشبكات الآمنة للفروع والشركات في مكة المكرمة. يشمل ذلك تركيب المبدلات، إعداد الموجهات، التمديدات الشبكية المنظمة، حلول الواي فاي، ربط كاميرات المراقبة، والدعم المستمر.",
+      en: "NEXPRO delivers complete office LAN and security networking setup for offices, branches, and commercial premises in Saudi Arabia. From switch installation, router configuration, and structured network cabling to enterprise Wi-Fi, CCTV integration, and ongoing support, we keep your business connected.",
+      ar: "تقدم نيكسبرو حلول تجهيز شبكات المكاتب LAN والشبكات الآمنة للفروع والشركات في المملكة العربية السعودية. يشمل ذلك تركيب المبدلات، إعداد الموجهات، التمديدات الشبكية المنظمة، حلول الواي فاي، ربط كاميرات المراقبة، والدعم المستمر.",
     },
     overviewPoints: [
       {
@@ -364,15 +364,15 @@ export const SERVICES: ServiceItem[] = [
       ar: "مرحباً نيكسبرو، أود الاستفسار عن تجهيز شبكات المكاتب LAN والواي فاي.",
     },
     seoTitle: {
-      en: "Complete Office LAN & Networking Solutions in Makkah | NEXPRO",
-      ar: "تجهيز شبكات المكاتب LAN والواي فاي في مكة المكرمة | نيكسبرو",
+      en: "Complete Office LAN & Networking Solutions in Saudi Arabia | NEXPRO",
+      ar: "تجهيز شبكات المكاتب LAN والواي فاي في المملكة العربية السعودية | نيكسبرو",
     },
     seoDescription: {
-      en: "Switch installation, router configuration, structured LAN cabling, Wi-Fi wireless solutions, and CCTV network integration in Makkah.",
-      ar: "تركيب المبدلات وإعداد الموجهات وتمديدات LAN وحلول الواي فاي وربط كاميرات المراقبة في مكة المكرمة.",
+      en: "Switch installation, router configuration, structured LAN cabling, Wi-Fi wireless solutions, and CCTV network integration in Saudi Arabia.",
+      ar: "تركيب المبدلات وإعداد الموجهات وتمديدات LAN وحلول الواي فاي وربط كاميرات المراقبة في المملكة العربية السعودية.",
     },
     featured: true,
-    displayOrder: 3,
+    displayOrder: 4,
   },
   {
     id: "it-support-maintenance",
@@ -386,8 +386,8 @@ export const SERVICES: ServiceItem[] = [
       ar: "خدمات التركيب والتهيئة وحل الأعطال والدعم الفني المستمر لأنظمة تقنية المعلومات في منشأتك.",
     },
     detailedDescription: {
-      en: "Keep your daily business operations running smoothly with NEXPRO's dedicated IT support and maintenance services in Makkah. We assist with system setup, hardware-software troubleshooting, network diagnostics, CCTV checkups, and ongoing technical support.",
-      ar: "حافظ على استمرارية عمل أنظمتك اليومية بكفاءة مع خدمات الدعم الفني والصيانة من نيكسبرو في مكة المكرمة. نساعدك في التثبيت والتهيئة، معالجة أعطال الأجهزة والبرمجيات، فحص الشبكات وكاميرات المراقبة، وتقديم الدعم المستمر.",
+      en: "Keep your daily business operations running smoothly with NEXPRO's dedicated IT support and maintenance services in Saudi Arabia. We assist with system setup, hardware-software troubleshooting, network diagnostics, CCTV checkups, and ongoing technical support.",
+      ar: "حافظ على استمرارية عمل أنظمتك اليومية بكفاءة مع خدمات الدعم الفني والصيانة من نيكسبرو في المملكة العربية السعودية. نساعدك في التثبيت والتهيئة، معالجة أعطال الأجهزة والبرمجيات، فحص الشبكات وكاميرات المراقبة، وتقديم الدعم المستمر.",
     },
     overviewPoints: [
       {
@@ -400,7 +400,7 @@ export const SERVICES: ServiceItem[] = [
       },
       {
         en: "System upgrades and ongoing local support in Makkah",
-        ar: "ترقية الأنظمة وتوفير دعم فني محلي مستمر في مكة المكرمة",
+        ar: "ترقية الأنظمة وتوفير دعم فني محلي مستمر في المملكة العربية السعودية",
       },
     ],
     thumbnailImage: "/images/services/it-support.webp",
@@ -450,8 +450,8 @@ export const SERVICES: ServiceItem[] = [
         icon: "Smartphone",
         title: { en: "Ongoing Local Support", ar: "دعم فني محلي مستمر" },
         description: {
-          en: "Direct communication and accessible technical assistance from our Makkah team.",
-          ar: "تواصل مباشر ودعم فني سريع عبر فريقنا المحلي في مكة المكرمة.",
+          en: "Direct communication and accessible technical assistance from our team.",
+          ar: "تواصل مباشر ودعم فني سريع عبر فريقنا المحلي في المملكة العربية السعودية.",
         },
       },
     ],
@@ -468,15 +468,119 @@ export const SERVICES: ServiceItem[] = [
       ar: "مرحباً نيكسبرو، أود الاستفسار عن خدمات الدعم الفني وصيانة الأنظمة لمنشأتي.",
     },
     seoTitle: {
-      en: "IT Support & Maintenance in Makkah | NEXPRO IT & Software Solutions",
-      ar: "الدعم الفني وصيانة الأنظمة في مكة المكرمة | نيكسبرو",
+      en: "IT Support & Maintenance in Saudi Arabia | NEXPRO IT & Software Solutions",
+      ar: "الدعم الفني وصيانة الأنظمة في المملكة العربية السعودية | نيكسبرو",
     },
     seoDescription: {
-      en: "Installation, configuration, troubleshooting, upgrades, and ongoing IT support for POS, CCTV, and office networks in Makkah.",
-      ar: "خدمات التركيب والتهيئة وحل الأعطال والترقية والدعم الفني المستمر لأنظمة نقاط البيع والمراقبة والشبكات في مكة المكرمة.",
+      en: "Installation, configuration, troubleshooting, upgrades, and ongoing IT support for POS, CCTV, and office networks in Saudi Arabia.",
+      ar: "خدمات التركيب والتهيئة وحل الأعطال والترقية والدعم الفني المستمر لأنظمة نقاط البيع والمراقبة والشبكات في المملكة العربية السعودية.",
     },
     featured: true,
-    displayOrder: 4,
+    displayOrder: 5,
+  },
+  {
+    id: "biometric-access-control",
+    slug: "biometric-access-control",
+    title: {
+      en: "Biometric & Access Control",
+      ar: "أنظمة البصمة والتحكم بالدخول",
+    },
+    shortDescription: {
+      en: "Smart time attendance, face recognition, RFID, and biometric door access control solutions for offices and commercial facilities.",
+      ar: "حلول ذكية للحضور والانصراف بالبصمة والتعرف على الوجه وبطاقات RFID وأنظمة التحكم بالدخول للمكاتب والمنشآت.",
+    },
+    detailedDescription: {
+      en: "NEXPRO delivers ZKTeco biometric time attendance and smart access control systems for offices, companies, factories, schools, and hospitals in Saudi Arabia. From fingerprint and face recognition terminals to RFID readers, magnetic locks, and exit switches, we help you manage staff attendance and secure entry points reliably.",
+      ar: "تقدم نيكسبرو أنظمة ZKTeco للحضور والانصراف والتحكم الذكي بالدخول للمكاتب والشركات والمصانع والمدارس والمستشفيات في المملكة العربية السعودية. من أجهزة البصمة والتعرف على الوجه إلى قارئات RFID والأقفال المغناطيسية وأزرار الخروج لتأمين المداخل وإدارة الدوام بكفاءة.",
+    },
+    overviewPoints: [
+      {
+        en: "ZKTeco Time Attendance & Biometric Fingerprint Terminals",
+        ar: "أجهزة ZKTeco للحضور والانصراف بالبصمة",
+      },
+      {
+        en: "Touchless Face Recognition & RFID Card Access Control",
+        ar: "التحكم بالدخول عبر التعرف على الوجه وبطاقات RFID",
+      },
+      {
+        en: "Magnetic Door Locks, Exit Buttons & Entry Security Integration",
+        ar: "الأقفال المغناطيسية وأزرار الخروج وتأمين المداخل",
+      },
+    ],
+    thumbnailImage: "/images/services/biometric-access.webp",
+    heroBannerImage: "/images/industries/office.webp",
+    galleryImages: [],
+    icon: "Smartphone",
+    highlights: [
+      {
+        en: "Time Attendance & Biometrics",
+        ar: "الحضور والانصراف بالبصمة",
+      },
+      {
+        en: "Face Recognition & RFID",
+        ar: "التعرف على الوجه وبطاقات RFID",
+      },
+      {
+        en: "Door Access Control Locks",
+        ar: "أقفال وأنظمة التحكم بالأبواب",
+      },
+    ],
+    keyFeatures: [
+      {
+        icon: "Activity",
+        title: { en: "Time Attendance", ar: "إدارة الحضور والانصراف" },
+        description: {
+          en: "Accurate employee attendance tracking with ZKTeco fingerprint and PIN terminals.",
+          ar: "تسجيل دقيق لحضور وانصراف الموظفين عبر أجهزة البصمة والرقم السري من ZKTeco.",
+        },
+      },
+      {
+        icon: "Building2",
+        title: { en: "Access Control", ar: "التحكم بالدخول والأبواب" },
+        description: {
+          en: "Secure doors with electromagnetic locks, door controllers, and push-to-exit switches.",
+          ar: "تأمين المداخل باستخدام الأقفال المغناطيسية ووحدات التحكم وأزرار الخروج.",
+        },
+      },
+      {
+        icon: "Camera",
+        title: { en: "Face Recognition", ar: "التعرف على الوجه" },
+        description: {
+          en: "Fast, touchless facial recognition verification for modern workplaces and high-traffic entrances.",
+          ar: "تحقق سريع وبدون تلامس عبر بصمة الوجه للمكاتب الحديثة والمداخل المزدحمة.",
+        },
+      },
+      {
+        icon: "Tags",
+        title: { en: "RFID Solution", ar: "حلول بطاقات RFID" },
+        description: {
+          en: "Proximity card and keyfob access readers for streamlined staff and visitor entry.",
+          ar: "قارئات بطاقات RFID الذكية لتنظيم دخول الموظفين والزوار بسهولة.",
+        },
+      },
+    ],
+    benefits: [],
+    suitableIndustries: [
+      { en: "Offices & Companies", ar: "المكاتب والشركات" },
+      { en: "Factories", ar: "المصانع" },
+      { en: "Schools", ar: "المدارس" },
+      { en: "Hospitals", ar: "المستشفيات" },
+    ],
+    faqs: [],
+    whatsappMessage: {
+      en: "Hello NEXPRO, I would like to enquire about Biometric Time Attendance & Access Control Systems.",
+      ar: "مرحباً نيكسبرو، أود الاستفسار عن أنظمة البصمة والحضور والانصراف والتحكم بالدخول.",
+    },
+    seoTitle: {
+      en: "Biometric Time Attendance & Access Control in Saudi Arabia | NEXPRO",
+      ar: "أنظمة البصمة والحضور والانصراف والتحكم بالدخول في المملكة العربية السعودية | نيكسبرو",
+    },
+    seoDescription: {
+      en: "ZKTeco biometric time attendance, face recognition, RFID, and door access control solutions for offices, companies, factories, schools, and hospitals in Saudi Arabia.",
+      ar: "أنظمة ZKTeco للبصمة والحضور والانصراف والتعرف على الوجه وRFID والتحكم بالأبواب للمكاتب والشركات والمصانع والمدارس والمستشفيات في المملكة العربية السعودية.",
+    },
+    featured: true,
+    displayOrder: 1,
   },
 ];
 

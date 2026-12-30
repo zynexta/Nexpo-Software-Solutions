@@ -28,12 +28,12 @@ export async function generateMetadata({
     path: "/about",
     title:
       locale === "ar"
-        ? "من نحن | نيكسبرو لحلول تقنية المعلومات والبرمجيات - مكة المكرمة"
-        : "About Us | NEXPRO IT & Software Solutions - Makkah",
+        ? "من نحن | نيكسبرو لحلول تقنية المعلومات والبرمجيات - السعودية"
+        : "About Us | NEXPRO IT & Software Solutions - Saudi Arabia",
     description:
       locale === "ar"
-        ? "تعرف على نيكسبرو لحلول تقنية المعلومات والبرمجيات في مكة المكرمة: أنظمة نقاط البيع، كاميرات المراقبة، وحلول الشبكات."
-        : "Learn about NEXPRO IT & Software Solutions in Makkah, Saudi Arabia—POS billing software, CCTV security, and office networking solutions.",
+        ? "تعرف على نيكسبرو لحلول تقنية المعلومات والبرمجيات في المملكة العربية السعودية: أنظمة نقاط البيع، كاميرات المراقبة، الشبكات، وأنظمة البصمة."
+        : "Learn about NEXPRO IT & Software Solutions in Saudi Arabia—POS billing software, CCTV security, office networking, and biometric access control.",
     image: "/images/about/nexpro-office.webp",
   });
 }

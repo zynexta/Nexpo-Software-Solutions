@@ -80,8 +80,40 @@ export default async function ContactPage({ params }: ContactPageProps) {
       <section className="border-b border-[#E5E7EB] bg-white py-10 sm:py-12">
         <Container>
           <div className="grid grid-cols-1 gap-4 md:grid-cols-3">
+            <div className="group flex items-center justify-between gap-3 rounded-xl border border-[#E5E7EB] bg-[#F5F7FA] p-5 transition-colors hover:border-[#112E4B] hover:bg-white">
+              <a
+                href={COMPANY_INFO.phoneHref}
+                className="flex min-w-0 items-center gap-4"
+              >
+                <span className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[#112E4B] text-white">
+                  <Phone className="h-5 w-5" aria-hidden="true" />
+                </span>
+                <div className="min-w-0">
+                  <p className="text-xs font-bold tracking-wider text-[#64748B] uppercase">
+                    {locale === "ar" ? "الهاتف / واتساب" : "Phone / WhatsApp"}
+                  </p>
+                  <p dir="ltr" className="mt-0.5 truncate font-heading text-base font-bold text-[#112E4B] group-hover:text-[#DB192E]">
+                    {COMPANY_INFO.phoneDisplay}
+                  </p>
+                </div>
+              </a>
+              <a
+                href={buildWhatsAppUrl(
+                  locale === "ar"
+                    ? "مرحباً نيكسبرو، أود الاستفسار عن خدماتكم."
+                    : "Hello NEXPRO, I would like to enquire about your services."
+                )}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label="WhatsApp"
+                className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#25D366]/15 text-[#16a34a] transition-colors hover:bg-[#25D366] hover:text-white"
+              >
+                <MessageCircle className="h-5 w-5" aria-hidden="true" />
+              </a>
+            </div>
+
             <a
-              href={COMPANY_INFO.phoneHref}
+              href={COMPANY_INFO.secondaryPhoneHref}
               className="group flex items-center gap-4 rounded-xl border border-[#E5E7EB] bg-[#F5F7FA] p-5 transition-colors hover:border-[#112E4B] hover:bg-white"
             >
               <span className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[#112E4B] text-white">
@@ -92,30 +124,7 @@ export default async function ContactPage({ params }: ContactPageProps) {
                   {t.contactSection.phoneLabel}
                 </p>
                 <p dir="ltr" className="mt-0.5 font-heading text-base font-bold text-[#112E4B] group-hover:text-[#DB192E]">
-                  {COMPANY_INFO.phoneDisplay}
-                </p>
-              </div>
-            </a>
-
-            <a
-              href={buildWhatsAppUrl(
-                locale === "ar"
-                  ? "مرحباً نيكسبرو، أود الاستفسار عن خدماتكم."
-                  : "Hello NEXPRO, I would like to enquire about your services."
-              )}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="group flex items-center gap-4 rounded-xl border border-[#E5E7EB] bg-[#F5F7FA] p-5 transition-colors hover:border-[#DB192E] hover:bg-white"
-            >
-              <span className="inline-flex h-11 w-11 shrink-0 items-center justify-center rounded-xl bg-[#DB192E] text-white">
-                <MessageCircle className="h-5 w-5" aria-hidden="true" />
-              </span>
-              <div>
-                <p className="text-xs font-bold tracking-wider text-[#64748B] uppercase">
-                  {t.contactSection.whatsappLabel}
-                </p>
-                <p dir="ltr" className="mt-0.5 font-heading text-base font-bold text-[#112E4B] group-hover:text-[#DB192E]">
-                  {COMPANY_INFO.whatsappDisplay}
+                  {COMPANY_INFO.secondaryPhoneDisplay}
                 </p>
               </div>
             </a>

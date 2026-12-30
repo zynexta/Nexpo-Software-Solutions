@@ -137,7 +137,7 @@ export function Footer({ locale }: FooterProps) {
               {t.footer.contact}
             </h3>
             <ul className="mt-3 space-y-2.5 text-xs sm:mt-4 sm:space-y-3 sm:text-sm">
-              <li>
+              <li className="flex items-center gap-2.5">
                 <a
                   href={COMPANY_INFO.phoneHref}
                   className="inline-flex items-center gap-2.5 text-slate-300 transition-colors hover:text-white"
@@ -145,8 +145,6 @@ export function Footer({ locale }: FooterProps) {
                   <Phone className="h-4 w-4 shrink-0 text-[#DB192E]" aria-hidden="true" />
                   <span dir="ltr">{COMPANY_INFO.phoneDisplay}</span>
                 </a>
-              </li>
-              <li>
                 <a
                   href={buildWhatsAppUrl(
                     locale === "ar"
@@ -155,10 +153,19 @@ export function Footer({ locale }: FooterProps) {
                   )}
                   target="_blank"
                   rel="noopener noreferrer"
+                  aria-label="WhatsApp"
+                  className="inline-flex h-6 w-6 items-center justify-center rounded bg-[#25D366]/20 text-[#4ade80] transition-colors hover:bg-[#25D366] hover:text-white"
+                >
+                  <MessageCircle className="h-3.5 w-3.5" aria-hidden="true" />
+                </a>
+              </li>
+              <li>
+                <a
+                  href={COMPANY_INFO.secondaryPhoneHref}
                   className="inline-flex items-center gap-2.5 text-slate-300 transition-colors hover:text-white"
                 >
-                  <MessageCircle className="h-4 w-4 shrink-0 text-[#DB192E]" aria-hidden="true" />
-                  <span dir="ltr">{COMPANY_INFO.whatsappDisplay}</span>
+                  <Phone className="h-4 w-4 shrink-0 text-[#DB192E]" aria-hidden="true" />
+                  <span dir="ltr">{COMPANY_INFO.secondaryPhoneDisplay}</span>
                 </a>
               </li>
               <li>

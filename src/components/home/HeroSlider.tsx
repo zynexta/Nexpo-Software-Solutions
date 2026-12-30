@@ -33,6 +33,7 @@ const MOBILE_FOCAL_POSITIONS: Record<number, string> = {
   0: "object-top md:object-center",
   1: "object-top md:object-center",
   2: "object-top md:object-center",
+  3: "object-[82%_20%] md:object-center",
 };
 
 const SLIDE_GRADIENTS: Record<number, string> = {
@@ -42,6 +43,8 @@ const SLIDE_GRADIENTS: Record<number, string> = {
   1: "bg-gradient-to-r from-[#0F1318]/92 via-[#0F1318]/60 to-transparent rtl:bg-gradient-to-l",
   // Slide 03: Deep enterprise navy-slate matching the cool blue server room
   2: "bg-gradient-to-r from-[#071522]/90 via-[#071522]/55 to-transparent rtl:bg-gradient-to-l",
+  // Slide 04: Subtle dark slate gradient matching the corporate entrance wall
+  3: "bg-gradient-to-r from-[#0F1722]/75 via-[#0F1722]/30 to-transparent rtl:bg-gradient-to-l",
 };
 
 const MOBILE_SLIDE_GRADIENTS: Record<number, string> = {
@@ -51,6 +54,8 @@ const MOBILE_SLIDE_GRADIENTS: Record<number, string> = {
   1: "bg-gradient-to-t from-[#0F1318]/95 via-[#0F1318]/70 to-transparent",
   // Slide 03: Deep enterprise navy bottom-to-top gradient
   2: "bg-gradient-to-t from-[#071522]/92 via-[#071522]/55 to-transparent",
+  // Slide 04: Deep slate bottom-to-top gradient for biometric slide
+  3: "bg-gradient-to-t from-[#0F1722]/92 via-[#0F1722]/55 to-transparent",
 };
 
 export function HeroSlider({ locale }: HeroSliderProps) {

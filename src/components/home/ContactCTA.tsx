@@ -30,8 +30,40 @@ export function ContactCTA({ locale, defaultServiceSlug }: ContactCTAProps) {
 
             <div className="mt-6 overflow-hidden rounded-xl border border-[#E5E7EB] bg-white divide-y divide-[#E5E7EB]">
               <div className="grid grid-cols-1 divide-y divide-[#E5E7EB] sm:grid-cols-2 sm:divide-y-0 sm:divide-x rtl:sm:divide-x-reverse">
+                <div className="flex items-center justify-between gap-2 p-3.5 transition-colors hover:bg-[#F5F7FA]">
+                  <a
+                    href={COMPANY_INFO.phoneHref}
+                    className="flex min-w-0 items-center gap-2.5"
+                  >
+                    <span className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-[#EDF3F8] text-[#112E4B]">
+                      <Phone className="h-4 w-4" aria-hidden="true" />
+                    </span>
+                    <div className="min-w-0">
+                      <p className="text-[11px] font-bold tracking-wider text-[#64748B] uppercase">
+                        {locale === "ar" ? "الهاتف / واتساب" : "Phone / WhatsApp"}
+                      </p>
+                      <p dir="ltr" className="truncate font-heading text-sm font-bold text-[#112E4B]">
+                        {COMPANY_INFO.phoneDisplay}
+                      </p>
+                    </div>
+                  </a>
+                  <a
+                    href={buildWhatsAppUrl(
+                      locale === "ar"
+                        ? "مرحباً نيكسبرو، أود الاستفسار عن خدماتكم."
+                        : "Hello NEXPRO, I would like to enquire about your services."
+                    )}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    aria-label="WhatsApp"
+                    className="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-lg bg-[#25D366]/15 text-[#16a34a] transition-colors hover:bg-[#25D366] hover:text-white"
+                  >
+                    <MessageCircle className="h-4 w-4" aria-hidden="true" />
+                  </a>
+                </div>
+
                 <a
-                  href={COMPANY_INFO.phoneHref}
+                  href={COMPANY_INFO.secondaryPhoneHref}
                   className="flex items-center gap-3 p-3.5 transition-colors hover:bg-[#F5F7FA]"
                 >
                   <span className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-[#EDF3F8] text-[#112E4B]">
@@ -42,30 +74,7 @@ export function ContactCTA({ locale, defaultServiceSlug }: ContactCTAProps) {
                       {t.contactSection.phoneLabel}
                     </p>
                     <p dir="ltr" className="truncate font-heading text-sm font-bold text-[#112E4B]">
-                      {COMPANY_INFO.phoneDisplay}
-                    </p>
-                  </div>
-                </a>
-
-                <a
-                  href={buildWhatsAppUrl(
-                    locale === "ar"
-                      ? "مرحباً نيكسبرو، أود الاستفسار عن خدماتكم."
-                      : "Hello NEXPRO, I would like to enquire about your services."
-                  )}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="flex items-center gap-3 p-3.5 transition-colors hover:bg-[#F5F7FA]"
-                >
-                  <span className="inline-flex h-9 w-9 shrink-0 items-center justify-center rounded-lg bg-[#EDF3F8] text-[#DB192E]">
-                    <MessageCircle className="h-4 w-4" aria-hidden="true" />
-                  </span>
-                  <div className="min-w-0">
-                    <p className="text-[11px] font-bold tracking-wider text-[#64748B] uppercase">
-                      {t.contactSection.whatsappLabel}
-                    </p>
-                    <p dir="ltr" className="truncate font-heading text-sm font-bold text-[#112E4B]">
-                      {COMPANY_INFO.whatsappDisplay}
+                      {COMPANY_INFO.secondaryPhoneDisplay}
                     </p>
                   </div>
                 </a>

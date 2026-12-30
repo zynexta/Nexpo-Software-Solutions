@@ -21,8 +21,8 @@ export const HERO_SLIDES: HeroSlide[] = [
       ar: "المتكامل.",
     },
     description: {
-      en: "POS billing, CCTV security, networking, biometric access, and IT support in Saudi Arabia.",
-      ar: "أنظمة نقاط البيع، كاميرات المراقبة، الشبكات، أنظمة البصمة، والدعم الفني في المملكة العربية السعودية.",
+      en: "Fast POS billing software, inventory tracking, and checkout hardware for retail and hospitality.",
+      ar: "أنظمة نقاط بيع وفوترة سريعة مع إدارة المخزون وأجهزة الكاشير لقطاعي التجزئة والمطاعم.",
     },
     primaryCta: {
       label: { en: "WhatsApp Us", ar: "تواصل عبر واتساب" },
@@ -122,6 +122,47 @@ export const HERO_SLIDES: HeroSlide[] = [
     imageAlt: {
       en: "Modern enterprise server rack with neatly organised ethernet cables and network switches",
       ar: "خزانة خوادم حديثة مع كابلات شبكة منظمة ومبدلات شبكة احترافية",
+    },
+  },
+  {
+    id: "slide-biometric",
+    serviceSlug: "biometric-access-control",
+    serviceName: {
+      en: "Biometric & Access Control",
+      ar: "أنظمة البصمة والتحكم بالدخول",
+    },
+    label: {
+      en: "BIOMETRIC & ACCESS CONTROL",
+      ar: "أنظمة البصمة والتحكم بالدخول",
+    },
+    headlinePrefix: {
+      en: "Smarter Access.",
+      ar: "تحكم أذكى.",
+    },
+    headlineHighlight: {
+      en: "Safer Spaces.",
+      ar: "مساحات أكثر أماناً.",
+    },
+    description: {
+      en: "ZKTeco biometric attendance, face recognition, and smart door access solutions for businesses in Saudi Arabia.",
+      ar: "حلول ZKTeco للحضور والانصراف بالبصمة والتعرف على الوجه والتحكم الذكي بالأبواب في السعودية.",
+    },
+    primaryCta: {
+      label: { en: "WhatsApp Us", ar: "تواصل عبر واتساب" },
+      type: "whatsapp",
+      whatsappMessage: {
+        en: "Hello NEXPRO, I would like to enquire about Biometric Time Attendance & Access Control Systems.",
+        ar: "مرحباً نيكسبرو، أود الاستفسار عن أنظمة البصمة والحضور والانصراف والتحكم بالدخول.",
+      },
+    },
+    secondaryCta: {
+      label: { en: "Explore Biometrics", ar: "استكشف أنظمة البصمة" },
+      href: "/services/biometric-access-control",
+    },
+    image: "/images/hero/biometric-access-control.webp",
+    imageAlt: {
+      en: "ZKTeco facial recognition and fingerprint biometric access control terminal at a modern corporate office entrance",
+      ar: "جهاز ZKTeco للتعرف على الوجه والبصمة للتحكم بالدخول عند مدخل مكتب حديث",
     },
   },
 ];

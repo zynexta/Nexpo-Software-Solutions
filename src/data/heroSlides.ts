@@ -21,8 +21,8 @@ export const HERO_SLIDES: HeroSlide[] = [
       ar: "بكل بساطة.",
     },
     description: {
-      en: "Fast POS billing software, inventory tracking, and checkout hardware for retail and hospitality.",
-      ar: "أنظمة نقاط بيع وفوترة سريعة مع إدارة المخزون وأجهزة الكاشير لقطاعي التجزئة والمطاعم.",
+      en: "Fast POS billing software, inventory tracking, and checkout hardware for wholesale, retail, restaurants, and hotels.",
+      ar: "أنظمة نقاط بيع وفوترة سريعة مع إدارة المخزون وأجهزة الكاشير لتجارة الجملة والتجزئة والمطاعم والفنادق.",
     },
     primaryCta: {
       label: { en: "WhatsApp Us", ar: "تواصل عبر واتساب" },

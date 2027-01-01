@@ -183,45 +183,21 @@ export default async function ContactPage({ params }: ContactPageProps) {
                 />
               </div>
 
-              {/* Compact Modern 2-Column National Address Card */}
+              {/* Clean Address Card (Address Header + Street, District, City + Google Maps) */}
               <div className="mt-6 overflow-hidden rounded-xl border border-[#E5E7EB] bg-white shadow-xs">
-                <div className="flex items-center justify-between bg-[#071522] px-5 py-3.5 text-white">
-                  <div className="flex items-center gap-2">
-                    <MapPin className="h-4 w-4 text-[#DB192E]" aria-hidden="true" />
-                    <span className="font-heading text-xs font-bold tracking-wider uppercase">
-                      {t.contactSection.addressLabel}
-                    </span>
-                  </div>
-                  <span dir="ltr" className="rounded bg-[#DB192E] px-2 py-0.5 text-[11px] font-extrabold tracking-wide">
-                    {COMPANY_INFO.nationalAddress.shortAddress}
+                <div className="flex items-center gap-2 bg-[#071522] px-5 py-3.5 text-white">
+                  <MapPin className="h-4 w-4 text-[#DB192E]" aria-hidden="true" />
+                  <span className="font-heading text-xs font-bold tracking-wider uppercase">
+                    {t.contactSection.addressLabel}
                   </span>
                 </div>
-
-                <dl className="grid grid-cols-2 gap-x-5 gap-y-3.5 p-5 text-xs sm:text-[13px]">
-                  <div className="col-span-2 border-b border-[#E5E7EB] pb-3">
+                <dl className="grid grid-cols-1 gap-4 p-5 text-xs sm:grid-cols-2 sm:text-[13px]">
+                  <div className="border-b border-[#E5E7EB] pb-3 sm:col-span-2">
                     <dt className="text-[11px] font-semibold tracking-wider text-[#64748B] uppercase">
                       {locale === "ar" ? "الشارع" : "Street"}
                     </dt>
                     <dd className="mt-0.5 font-semibold text-[#112E4B]">
                       {COMPANY_INFO.nationalAddress.street[locale]}
-                    </dd>
-                  </div>
-
-                  <div>
-                    <dt className="text-[11px] font-semibold tracking-wider text-[#64748B] uppercase">
-                      {locale === "ar" ? "رقم المبنى" : "Building No."}
-                    </dt>
-                    <dd dir="ltr" className="mt-0.5 font-bold text-[#112E4B]">
-                      {COMPANY_INFO.nationalAddress.buildingNumber}
-                    </dd>
-                  </div>
-
-                  <div>
-                    <dt className="text-[11px] font-semibold tracking-wider text-[#64748B] uppercase">
-                      {locale === "ar" ? "الرقم الإضافي" : "Additional No."}
-                    </dt>
-                    <dd dir="ltr" className="mt-0.5 font-bold text-[#112E4B]">
-                      {COMPANY_INFO.nationalAddress.additionalNumber}
                     </dd>
                   </div>
 
@@ -236,30 +212,22 @@ export default async function ContactPage({ params }: ContactPageProps) {
 
                   <div>
                     <dt className="text-[11px] font-semibold tracking-wider text-[#64748B] uppercase">
-                      {locale === "ar" ? "الرمز البريدي" : "Postal Code"}
+                      {locale === "ar" ? "المدينة" : "City"}
                     </dt>
-                    <dd dir="ltr" className="mt-0.5 font-bold text-[#112E4B]">
-                      {COMPANY_INFO.nationalAddress.postalCode}
+                    <dd className="mt-0.5 font-semibold text-[#112E4B]">
+                      {COMPANY_INFO.nationalAddress.city[locale]},{" "}
+                      {COMPANY_INFO.nationalAddress.country[locale]}
                     </dd>
                   </div>
 
-                  <div className="col-span-2 flex flex-wrap items-center justify-between gap-3 border-t border-[#E5E7EB] pt-3">
-                    <div>
-                      <dt className="text-[11px] font-semibold tracking-wider text-[#64748B] uppercase">
-                        {locale === "ar" ? "المدينة" : "City"}
-                      </dt>
-                      <dd className="mt-0.5 font-semibold text-[#112E4B]">
-                        {COMPANY_INFO.nationalAddress.city[locale]},{" "}
-                        {COMPANY_INFO.nationalAddress.country[locale]}
-                      </dd>
-                    </div>
-
+                  <div className="border-t border-[#E5E7EB] pt-3 sm:col-span-2">
                     <a
                       href={COMPANY_INFO.nationalAddress.googleMapsUrl}
                       target="_blank"
                       rel="noopener noreferrer"
-                      className="inline-flex items-center gap-1.5 rounded-lg border border-[#E5E7EB] bg-[#F5F7FA] px-3 py-2 text-xs font-bold text-[#112E4B] transition-colors hover:border-[#112E4B] hover:bg-white"
+                      className="inline-flex items-center gap-1.5 rounded-lg border border-[#E5E7EB] bg-[#F5F7FA] px-3.5 py-2 text-xs font-bold text-[#112E4B] transition-colors hover:border-[#112E4B] hover:bg-white"
                     >
+                      <MapPin className="h-3.5 w-3.5 text-[#112E4B]" aria-hidden="true" />
                       <span>{t.contactSection.viewOnMaps}</span>
                       <ExternalLink className="h-3.5 w-3.5 text-[#DB192E]" aria-hidden="true" />
                     </a>

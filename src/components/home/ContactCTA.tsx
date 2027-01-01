@@ -104,10 +104,7 @@ export function ContactCTA({ locale, defaultServiceSlug }: ContactCTAProps) {
                   </span>
                   <div>
                     <p className="text-[11px] font-bold tracking-wider text-[#64748B] uppercase">
-                      {t.contactSection.addressLabel} ·{" "}
-                      <span dir="ltr" className="text-[#DB192E]">
-                        {COMPANY_INFO.nationalAddress.shortAddress}
-                      </span>
+                      {t.contactSection.addressLabel}
                     </p>
                     <p className="mt-0.5 text-xs leading-relaxed text-[#64748B]">
                       {COMPANY_INFO.nationalAddress.formatted[locale]}

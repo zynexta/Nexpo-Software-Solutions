@@ -108,7 +108,7 @@ export const en = {
     phoneLabel: "Phone",
     whatsappLabel: "WhatsApp",
     emailLabel: "Email",
-    addressLabel: "National Address",
+    addressLabel: "Address",
     shortAddressLabel: "Short Address",
     viewOnMaps: "Open in Google Maps",
   },
@@ -222,7 +222,7 @@ export const en = {
     bannerTitle: "Start a Conversation with NEXPRO",
     bannerDescription:
       "Reach out by phone, email, or WhatsApp to discuss your business technology requirements across Saudi Arabia.",
-    addressTitle: "Office & National Address",
+    addressTitle: "Office Location",
     directChannelsTitle: "Direct Contact Channels",
     hoursLabel: "Location",
     hoursValue: "Saudi Arabia",

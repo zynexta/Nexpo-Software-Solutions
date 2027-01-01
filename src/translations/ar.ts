@@ -108,7 +108,7 @@ export const ar = {
     phoneLabel: "الهاتف",
     whatsappLabel: "واتساب",
     emailLabel: "البريد الإلكتروني",
-    addressLabel: "العنوان الوطني",
+    addressLabel: "العنوان",
     shortAddressLabel: "العنوان المختصر",
     viewOnMaps: "عرض على خرائط جوجل",
   },
@@ -222,7 +222,7 @@ export const ar = {
     bannerTitle: "ابدأ محادثة مع فريق نيكسبرو",
     bannerDescription:
       "تواصل معنا عبر الهاتف أو البريد الإلكتروني أو واتساب لمناقشة احتياجاتك التقنية في المملكة العربية السعودية.",
-    addressTitle: "المكتب والعنوان الوطني",
+    addressTitle: "موقع المكتب",
     directChannelsTitle: "قنوات التواصل المباشر",
     hoursLabel: "الموقع",
     hoursValue: "المملكة العربية السعودية",

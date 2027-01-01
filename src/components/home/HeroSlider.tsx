@@ -4,8 +4,6 @@ import Link from "next/link";
 import { useRef, useState } from "react";
 import { motion, useReducedMotion } from "framer-motion";
 import {
-  ArrowLeft,
-  ArrowRight,
   ArrowUpRight,
   MessageCircle,
 } from "lucide-react";

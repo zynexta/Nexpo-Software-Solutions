@@ -98,8 +98,8 @@ export const SERVICES: ServiceItem[] = [
         icon: "MonitorSmartphone",
         title: { en: "Touch Screen POS Terminal", ar: "شاشة نقاط البيع اللمسية" },
         description: {
-          en: "Modern responsive touchscreen terminals suited for retail counters and hospitality.",
-          ar: "أجهزة نقاط بيع حديثة بشاشة لمس مناسبة لمحلات التجزئة والمطاعم.",
+          en: "Modern responsive touchscreen terminals suited for wholesale, retail, restaurants, and hotels.",
+          ar: "أجهزة نقاط بيع حديثة بشاشة لمس مناسبة لتجارة الجملة والتجزئة والمطاعم والفنادق.",
         },
       },
       {
@@ -132,7 +132,7 @@ export const SERVICES: ServiceItem[] = [
       { en: "Retail Stores", ar: "متاجر التجزئة" },
       { en: "Supermarkets", ar: "السوبرماركت" },
       { en: "Wholesale Outlets", ar: "محلات الجملة" },
-      { en: "Restaurants & Cafés", ar: "المطاعم والمقاهي" },
+      { en: "Restaurants & Hotels", ar: "المطاعم والفنادق" },
     ],
     faqs: [],
     whatsappMessage: {
@@ -458,7 +458,7 @@ export const SERVICES: ServiceItem[] = [
     benefits: [],
     suitableIndustries: [
       { en: "Retail Stores", ar: "متاجر التجزئة" },
-      { en: "Restaurants & Cafés", ar: "المطاعم والمقاهي" },
+      { en: "Restaurants & Hotels", ar: "المطاعم والفنادق" },
       { en: "Corporate Offices", ar: "المكاتب والشركات" },
       { en: "Commercial Buildings", ar: "المباني التجارية" },
     ],

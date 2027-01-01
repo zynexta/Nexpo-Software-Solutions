@@ -50,10 +50,10 @@ export const COMPANY_INFO = {
       ar: "المملكة العربية السعودية",
     },
     formatted: {
-      en: "3086 Prince Fawaz Ibn Saud Ibn Farhan St, 7778 Ar Rusayfah, Makkah 24232, Saudi Arabia",
-      ar: "3086 شارع الأمير فواز بن سعود بن فرحان، 7778 حي الرصيفة، مكة المكرمة 24232، المملكة العربية السعودية",
+      en: "Prince Fawaz Ibn Saud Ibn Farhan St, Ar Rusayfah, Makkah, Saudi Arabia",
+      ar: "شارع الأمير فواز بن سعود بن فرحان، حي الرصيفة، مكة المكرمة، المملكة العربية السعودية",
     },
     googleMapsUrl:
-      "https://www.google.com/maps/search/?api=1&query=MCCA3086+Ar+Rusayfah+Makkah+24232+Saudi+Arabia",
+      "https://www.google.com/maps/search/?api=1&query=Prince+Fawaz+Ibn+Saud+Ibn+Farhan+St+Ar+Rusayfah+Makkah+Saudi+Arabia",
   },
 } as const;

@@ -9,16 +9,16 @@ export const HERO_SLIDES: HeroSlide[] = [
       ar: "أنظمة نقاط البيع والفوترة",
     },
     label: {
-      en: "SAUDI ARABIA",
-      ar: "المملكة العربية السعودية",
+      en: "POS BILLING SOFTWARE",
+      ar: "أنظمة نقاط البيع والفوترة",
     },
     headlinePrefix: {
-      en: "Your Complete",
-      ar: "شريكك التقني",
+      en: "Your Entire Store,",
+      ar: "متجرك بالكامل،",
     },
     headlineHighlight: {
-      en: "IT Partner.",
-      ar: "المتكامل.",
+      en: "Simplified.",
+      ar: "بكل بساطة.",
     },
     description: {
       en: "Fast POS billing software, inventory tracking, and checkout hardware for retail and hospitality.",
